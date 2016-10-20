@@ -16,4 +16,4 @@ Welcome to the events-calendar wiki!
 |save_rate(): , get_rate():    |    |
 
 ## Class Diagram 
-[class diagram](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/classdiagram.png?raw=true)
+![class diagram](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/classdiagram.png?raw=true)
