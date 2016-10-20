@@ -14,3 +14,6 @@ Welcome to the events-calendar wiki!
 | Ratings  |   |
 |---|---|
 |save_rate(): , get_rate():    |    |
+
+## Class Diagram 
+[class diagram](https://github.com/unicorn.png)
