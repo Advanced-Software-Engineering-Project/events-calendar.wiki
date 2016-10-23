@@ -4,7 +4,7 @@ Welcome to the events-calendar wiki!
 
 ![API](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/wiki_images/API.png?raw=true)
 
-## Favorites CRC Crc
+## Favorites CRC Card
 ![Favorites](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/wiki_images/favorites.png?raw=true)
 
 ## Ratings CRC Card
