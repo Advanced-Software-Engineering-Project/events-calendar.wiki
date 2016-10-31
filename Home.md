@@ -12,3 +12,16 @@ Welcome to the events-calendar wiki!
 
 ## Class Diagram 
 ![class diagram](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/wiki_images/classdiagram.png?raw=true)
+
+```python
+class Event():
+    id = db.Column(db.Text, primary_key=True)
+    datetime = db.Column(db.String(30))
+    location = db.Column(db.String(100))
+    group = db.Column(db.String(100))
+    title = db.Column(db.String(100))
+    group_url = db.Column(db.Text)
+    photo_url = db.Column(db.Text)
+    rating = db.Column(db.Integer)
+    favorite = db.Column(db.Integer)
+```
