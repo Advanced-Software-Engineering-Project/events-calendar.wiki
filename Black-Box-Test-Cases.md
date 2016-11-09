@@ -1,6 +1,8 @@
 ## Signup
 ### Show signup (front-end)
+As a user, I want to see the sign up page when I got to the Events Calendar URL, `localhost:5000`.
 ### Signup success (back-end)
+As a user, 
 ### Signup bad email (front-end)
 ### Signup exists (back-end)
 ### Signup password doesn't match (front-end)
