@@ -26,7 +26,7 @@ As a user, when I click on the 'Log In' tab in the home page, I should see the '
 ### Login Success (front/back-end)
 As a user, if I log in successfully, I will see the events page. To log in successfully, I have to input the email associated to an existing account and the password associated to that account in the 'Email' and 'Password' fields.
 Server returns `200`.
-Upon a successful log in, back-end will display `status code 200`.
+Upon a successful log in, back-end will display `200`.
 ### No email (front-end)
 As a user, if there is no email in the 'Email' field when I click on the 'Log In' button, the page will display an error. 
 ### No password (front-end)
@@ -36,8 +36,9 @@ As a user, I have to input the correct email with the associated password in ord
 Server returns `401 unauthorized`.
 
 ## Logout
-### no events for event page 
+### Logout (back-end) 
 As a user, I can log out by clicking the 'Log out' button in the navigation bar under the 'Account' Dropdown menu. When I log out, I will be directed to the Sign up/login page.
+Server returns `200`.
 
 ## Favorites
 ### Set favorites (front/back-end)
@@ -59,6 +60,7 @@ Edge case:
 ##Events
 ### Show events 
 As a user, when I go to the Events Calendar page, I should see events on campus. 
+Server returns events and `200`.
 
 Edge cases: 
 * When there is one upcoming event, the page should show one event.
@@ -68,5 +70,4 @@ Additional things to check for:
 * Each event has a title, date, time, organization, url (front-end)
 * Each event has a group, id, group_id (back-end)
 
-Server returns events and `200`.
 
