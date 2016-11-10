@@ -2,18 +2,14 @@ Welcome to the events-calendar wiki!
 
 ## CRC Cards
 
+### User
+![](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/wiki_images/user.png?raw=true)
+
+### Event
+![](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/wiki_images/event.png?raw=true)
+
+### API Manager
+![](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/wiki_images/APIManager.png?raw=true)
 
 ## Class Diagram 
-
-```python
-class Event():
-    id = db.Column(db.Text, primary_key=True)
-    datetime = db.Column(db.String(30))
-    location = db.Column(db.String(100))
-    group = db.Column(db.String(100))
-    title = db.Column(db.String(100))
-    group_url = db.Column(db.Text)
-    photo_url = db.Column(db.Text)
-    rating = db.Column(db.Integer)
-    favorite = db.Column(db.Integer)
-```
+![](https://github.com/Advanced-Software-Engineering-Project/events-calendar/blob/master/wiki_images/class.png?raw=true)
