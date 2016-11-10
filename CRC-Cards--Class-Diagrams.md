@@ -1,5 +1,3 @@
-Welcome to the events-calendar wiki!
-
 ## CRC Cards
 
 ### User
