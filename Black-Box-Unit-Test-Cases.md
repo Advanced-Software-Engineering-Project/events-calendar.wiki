@@ -50,12 +50,20 @@ Server returns `200`.
 ### Show favorites (front/back-end)
 As a user, I can see which events I favorited on the Events Calendar page. The events I favorited will have red hearts while the others will have empty hearts. 
 Server returns favorites and `200`.
+### Set a pre-set favorite (back-end)
+As a user, if I set a pre-set favorite again, the server returns `409`
+### Unset a not-favorited item (back-end)
+As a user, if I unfavorite a not-favorited event, the server returns `404`
 
 Edge case: 
 * If I do not have any favorited events, all of the events will have empty hearts. 
 * I can favorite/unfavorite the first event on the page
 * I can favorite/unfavorite the last event on the page
 
+##Rating
+###Show rating
+###Rate
+###Duplicate Rate
 
 ##Events
 ### Show events 
