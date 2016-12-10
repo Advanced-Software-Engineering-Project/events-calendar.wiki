@@ -229,7 +229,7 @@ If I do not have any favorited events, all of the events will have empty hearts.
 ###Show favorites in “My Favorites” page (front-end)
 As a user, I can see which events I favorited on the page by clicking “My Favorites” page. The event I favorited will show on this page. 
 
-**Edge cases: **
+**Edge cases:**
 Users can favorite all events on the page. 
 
 **Script:**
@@ -240,7 +240,7 @@ Users can favorite all events on the page.
     User sees: list of events that they have favorited as indicated by the filled hearts. 
 
 
-###Show no favorites in “My Favorites” page (front-end)
+###Show no favorites in “My Favorites” page (front-end)   
 As a user, if I have not favorited any events and I click on the “My Favorites” button, I will be notified that I do not have any favorited events.
 
 **Script:**
