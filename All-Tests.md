@@ -4,6 +4,7 @@
 As a user, I want to see the signup page when I got to the Events Calendar URL, localhost:5000. If I am in the 'Log In' tab, I can click on the 'Sign up' tab to go to the sig up page.  
 
 **Script:**  
+
 1.  Go to page: http://columbia-events-calendar.herokuapp.com/  
   User sees: sign up page
 
@@ -280,6 +281,7 @@ If  a group has no rating, the rating will display 5 stars.
 As a user, I can rate any of the groups hosting the events by hovering my mouse over the stars. 
 
 **Script:**
+
 1. User on homepage (after successfully login in or signing up).  
      User sees: list of events, each with a rating of the group indicated by the stars.  
 2. User hovers over star  
@@ -294,6 +296,7 @@ As a user, I can rate any of the groups hosting the events by hovering my mouse 
 As a user, I can rate any of the groups again.
 
 **Script:**
+
 1. User on homepage (after successfully login in or signing up).  
      User sees: list of events, each with a rating of the group indicated by the stars.  
 2. User hovers over star  
