@@ -64,4 +64,7 @@ vim pg_hba.conf
 host    eventscalendardb         dbusername         0.0.0.0/0          md5
 ```
 
-
+```
+export POSTGRES_HOME=/usr/lib/postgresql/9.5
+export PATH=$POSTGRES_HOME/bin:$PATH
+```
