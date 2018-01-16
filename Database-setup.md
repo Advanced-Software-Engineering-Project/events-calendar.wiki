@@ -38,6 +38,16 @@ sudo su postgres
 psql
 ```
 Then create database, user, password.
+```
+CREATE DATABASE oracle;
+\l
+CREATE USER prophet WITH PASSWORD 'prophetpwd';
+ALTER DATABASE oracle OWNER TO prophet;
+```
+
+```
+psql -U prophet -d oracle -h 127.0.0.1 -p 5432
+```
 
 ### Remote Access
 After setting firewall to allow access from 0.0.0.0 to database port (default 5432),
