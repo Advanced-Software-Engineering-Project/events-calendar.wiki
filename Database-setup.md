@@ -65,6 +65,7 @@ host    eventscalendardb         dbusername         0.0.0.0/0          md5
 ```
 
 ```
-export POSTGRES_HOME=/usr/lib/postgresql/9.5
-export PATH=$POSTGRES_HOME/bin:$PATH
+/etc/init.d/postgresql start
+/etc/init.d/postgresql restart
+systemctl status postgresql.service
 ```
